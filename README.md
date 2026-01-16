@@ -8,6 +8,3 @@ Everything lives in `deepagent.ipynb`.
 - Install dependencies: `uv add deepagents langchain-openai python-dotenv`
 - Create `.env` with `OPENAI_API_KEY=...`
 - Open `deepagent.ipynb` and run the cells
-
-## Notes
-- This is a demo only and skips production-grade safety checks.
